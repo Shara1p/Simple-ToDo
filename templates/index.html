@@ -10,7 +10,9 @@
 
 <div class="content">
     <h1>ToDo App</h1>
-
+    {% if tasks|length < 1 %}
+    <h4 style="text-align: center;">There are no tasks. Create one below now!</h4>
+    {% else %}
     <table border="1">
          <tr>
             <th>Task</th>
