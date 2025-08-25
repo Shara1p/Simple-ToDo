@@ -95,3 +95,37 @@ input[type="submit"] {
 input[type="submit"]:hover {
     background: #fda085;
 }
+
+.todo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.todo-card {
+    background: #fafafa;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(247, 109, 109, 0.08);
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    transition: box-shadow 0.2s;
+    border: 2px solid #f76d6d; /* Добавлено: красная рамка */
+}
+
+.todo-card:hover {
+    box-shadow: 0 4px 16px rgba(247, 109, 109, 0.16);
+}
+
+.todo-card a i {
+    font-size: 1.3em;
+    margin-right: 8px;
+    color: #f76d6d;
+    transition: color 0.2s;
+}
+.todo-card a i:hover {
+    color: #ffb88c;
+}
